@@ -1,0 +1,65 @@
+# ==========================================
+# Python - Archivos compilados y caché
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Django - Archivos específicos del Framework
+# ==========================================
+# Archivos de medios subidos por usuarios (Media)
+media/
+# archivos estáticos
+staticfiles/
+static_root/
+
+# Base de datos local por defecto (SQLite)
+*.sqlite3
+*.sqlite3-journal
+
+
+# ==========================================
+# Django Migraciones - Ignorar archivos
+# ==========================================
+**/migrations/*.py
+!**/migrations/__init__.py
+
+
+# ==========================================
+# Entornos Virtuales (Virtual Environments)
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Variables de Entorno y Seguridad 
+# ==========================================
+.env
+.ini
+.psark
+LocalSettings.py
+secrets.json
